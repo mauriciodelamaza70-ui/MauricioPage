@@ -19,7 +19,7 @@ const tracks: Track[] = [
     id: 'valse-des-bonnes',
     title: 'Valse des bonnes',
     image: '', // PENDIENTE: portada Valse des bonnes
-    videoId: '', // PENDIENTE: YouTube
+    videoId: '39vsxbNFZWE',
     platformsUrl: '', // PENDIENTE: HyperFollow
     description: [
       'Para *Les Bonnes*, de Jean Genet, toda la música nace de una sola nota. En re menor, el do sostenido es la nota que siempre quiere subir a casa, al re, y casi nunca la dejo llegar. Es el juego de las criadas: un ritual que repiten una y otra vez sin terminar de cumplirlo.',
@@ -30,7 +30,7 @@ const tracks: Track[] = [
     id: 'ostinato-des-bonnes',
     title: 'Ostinato des bonnes',
     image: '', // PENDIENTE: portada Ostinato des bonnes
-    videoId: '', // PENDIENTE: YouTube
+    videoId: 'AfwshvnIUic',
     platformsUrl: '', // PENDIENTE: HyperFollow
     description: [
       'Para los asesinatos, el vals deja de ser vals. La misma melodía pasa a la viola, el fagot y los oboes, más lenta, en un compás de cuatro donde ya nadie baila. Un piano repite un arpegio parejo, como una caja de música que no se detiene, y el contrabajo oscila entre re y do sostenido en un pulso de tres que nunca coincide del todo con el compás: el vals que ya no está, pero sigue latiendo debajo.',
@@ -41,7 +41,7 @@ const tracks: Track[] = [
     id: 'marche-funebre-des-bonnes',
     title: 'Marche funèbre des bonnes',
     image: '', // PENDIENTE: portada Marche funèbre des bonnes
-    videoId: '', // PENDIENTE: YouTube
+    videoId: 'Pwg_ETBcpA8',
     platformsUrl: '', // PENDIENTE: HyperFollow
     description: [
       'La tercera transformación es una marcha fúnebre: el ritual, por fin, se cumple. Los acordes caminan con el paso pesado de un cortejo. En la primera mitad, el tambor y la tarola aparecen de vez en cuando, cada vez más cerca; en la segunda, el cortejo ya llegó y marcha completo. La película abre con el vals y cierra con esta marcha: del disfraz al entierro.',
