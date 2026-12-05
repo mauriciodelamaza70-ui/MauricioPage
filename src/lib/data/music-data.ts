@@ -2,6 +2,14 @@ import type { MusicCategory } from '../types';
 
 export const musicCategories: MusicCategory[] = [
   {
+    id: 'musica-para-escena',
+    title: 'Música para escena',
+    description: 'Algunas obras nacen para que otros las habiten',
+    image: '/images/valse-des-bonnes-cover.webp',
+    imageAlt: 'Música para escena — Mauricio de la Maza',
+    href: '/musica/musica-para-escena',
+  },
+  {
     id: 'krakatoa',
     title: 'Krakatoa',
     description: 'El rugido de un volcán transformado en música',
@@ -61,14 +69,6 @@ export const musicCategories: MusicCategory[] = [
     description: 'Algunas obras nacen del lugar donde uno nació',
     image: '/images/campanas-cover.jpg',
     href: '/musica/pinceladas-mexicanas',
-  },
-  {
-    id: 'musica-para-escena',
-    title: 'Música para escena',
-    description: 'Algunas obras nacen para que otros las habiten',
-    image: '/images/valse-des-bonnes-cover.webp',
-    imageAlt: 'Música para escena — Mauricio de la Maza',
-    href: '/musica/musica-para-escena',
   },
   {
     id: 'asia',
