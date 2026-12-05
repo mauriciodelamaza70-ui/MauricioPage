@@ -18,7 +18,7 @@ const tracks: Track[] = [
   {
     id: 'valse-des-bonnes',
     title: 'Valse des bonnes',
-    image: '', // PENDIENTE: portada Valse des bonnes
+    image: '/images/valse-des-bonnes-cover.webp',
     videoId: '39vsxbNFZWE',
     platformsUrl: '', // PENDIENTE: HyperFollow
     description: [
@@ -29,7 +29,7 @@ const tracks: Track[] = [
   {
     id: 'ostinato-des-bonnes',
     title: 'Ostinato des bonnes',
-    image: '', // PENDIENTE: portada Ostinato des bonnes
+    image: '/images/ostinato-des-bonnes-cover.webp',
     videoId: 'AfwshvnIUic',
     platformsUrl: '', // PENDIENTE: HyperFollow
     description: [
@@ -40,7 +40,7 @@ const tracks: Track[] = [
   {
     id: 'marche-funebre-des-bonnes',
     title: 'Marche funèbre des bonnes',
-    image: '', // PENDIENTE: portada Marche funèbre des bonnes
+    image: '/images/marche-funebre-des-bonnes-cover.webp',
     videoId: 'Pwg_ETBcpA8',
     platformsUrl: '', // PENDIENTE: HyperFollow
     description: [
@@ -50,7 +50,7 @@ const tracks: Track[] = [
   {
     id: 'la-diva-y-el-ganster',
     title: 'La diva y el gánster',
-    image: '', // PENDIENTE: portada La diva y el gánster
+    image: '/images/la-diva-y-el-gangster-cover.webp',
     videoId: '', // PENDIENTE: YouTube
     platformsUrl: '', // PENDIENTE: HyperFollow
     description: [

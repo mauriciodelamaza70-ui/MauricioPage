@@ -66,8 +66,7 @@ export const musicCategories: MusicCategory[] = [
     id: 'musica-para-escena',
     title: 'Música para escena',
     description: 'Algunas obras nacen para que otros las habiten',
-    // PENDIENTE: imagen provisional; sustituir por la portada de Valse des bonnes cuando esté lista.
-    image: '/images/teatro-araiza/la-loca-del-maniqui.jpg',
+    image: '/images/valse-des-bonnes-cover.webp',
     imageAlt: 'Música para escena — Mauricio de la Maza',
     href: '/musica/musica-para-escena',
   },
