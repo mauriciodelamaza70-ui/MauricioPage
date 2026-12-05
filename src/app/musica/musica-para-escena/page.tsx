@@ -7,8 +7,7 @@ import { siteConfig } from '@/lib/data';
 
 /* ------------------------------------------------------------------
  * MATERIALES DE CADA PIEZA
- * Pendiente: el videoId de La diva y el gánster. Sustituye la cadena vacía ('')
- * por el valor real:
+ * Campos de cada pieza:
  *   image        → ruta de la portada cuadrada, p. ej. '/images/valse-des-bonnes-cover.webp'
  *   videoId      → ID del video de YouTube (lo que va después de "watch?v=")
  *   platformsUrl → enlace de DistroKid HyperFollow
@@ -55,7 +54,7 @@ const tracks: Track[] = [
     id: 'la-diva-y-el-ganster',
     title: 'La diva y el gánster',
     image: '/images/la-diva-y-el-gangster-cover.webp',
-    videoId: '', // PENDIENTE: YouTube
+    videoId: 'o4GjViDGQT8',
     platformsUrl:
       'https://distrokid.com/hyperfollow/mauriciodelamaza/la-diva-y-el-gnster-original-stage-production-soundtrack?ref=release',
     description: [
