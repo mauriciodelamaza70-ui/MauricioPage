@@ -63,6 +63,15 @@ export const musicCategories: MusicCategory[] = [
     href: '/musica/pinceladas-mexicanas',
   },
   {
+    id: 'musica-para-escena',
+    title: 'Música para escena',
+    description: 'Algunas obras nacen para que otros las habiten',
+    // PENDIENTE: imagen provisional; sustituir por la portada de Valse des bonnes cuando esté lista.
+    image: '/images/teatro-araiza/la-loca-del-maniqui.jpg',
+    imageAlt: 'Música para escena — Mauricio de la Maza',
+    href: '/musica/musica-para-escena',
+  },
+  {
     id: 'asia',
     title: 'Asia',
     description: 'El mundo que un macedonio descubrió con Alejandro Magno',

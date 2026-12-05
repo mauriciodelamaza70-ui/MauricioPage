@@ -21,6 +21,7 @@ const staticRoutes = [
   '/musica/krakatoa',
   '/musica/lidia',
   '/musica/locus',
+  '/musica/musica-para-escena',
   '/musica/nacieron-los-perritos',
   '/musica/pinceladas-mexicanas',
   '/musica/post-punk',
