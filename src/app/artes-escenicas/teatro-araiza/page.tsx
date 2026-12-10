@@ -6,7 +6,7 @@ import { teatroAraiza, TEATRO_ARAIZA_PLAYLIST_ID } from "@/lib/data/teatro-araiz
 
 const PAGE_TITLE = "Teatro de Xavier Araiza | Mauricio de la Maza-Benignos";
 const PAGE_DESCRIPTION =
-  "Registros cinematográficos de La diva y el gánster, Diálogo entre un sacerdote y un moribundo, A puerta cerrada y La loca del maniquí, obras de Xavier Araiza montadas en formato de cine por Mauricio de la Maza-Benignos.";
+  "Registros cinematográficos de Las sirvientas, La diva y el gánster, Diálogo entre un sacerdote y un moribundo, A puerta cerrada y La loca del maniquí, obras de Xavier Araiza montadas en formato de cine por Mauricio de la Maza-Benignos.";
 
 export const metadata: Metadata = {
   title: PAGE_TITLE,

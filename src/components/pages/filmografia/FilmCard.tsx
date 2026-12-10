@@ -69,20 +69,30 @@ export default function FilmCard({ film, index, lang }: { film: Film; index: num
             className="absolute inset-0 h-full w-full border-0"
           />
         ) : (
-          <Link href={`https://${film.website}`} target="_blank" rel="noopener noreferrer">
+          film.website ? (
+            <Link href={`https://${film.website}`} target="_blank" rel="noopener noreferrer">
+              <Image
+                src={film.poster}
+                alt={film.title}
+                fill
+                sizes="(min-width: 1024px) 40vw, 100vw"
+                className="object-cover transition-transform duration-700 group-hover:scale-105"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-8">
+                <p className="text-white text-lg font-bold">
+                  {film.title} ({film.year})
+                </p>
+              </div>
+            </Link>
+          ) : (
             <Image
               src={film.poster}
-              alt={film.title}
+              alt={`${title} (${film.year})`}
               fill
               sizes="(min-width: 1024px) 40vw, 100vw"
-              className="object-cover transition-transform duration-700 group-hover:scale-105"
+              className="object-cover"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-8">
-              <p className="text-white text-lg font-bold">
-                {film.title} ({film.year})
-              </p>
-            </div>
-          </Link>
+          )
         )}
       </div>
 
@@ -199,17 +209,20 @@ export default function FilmCard({ film, index, lang }: { film: Film; index: num
                 <p className="text-muted-foreground">{film.streaming}</p>
               </div>
             )}
+            {(film.website || film.imdb || film.review) && (
             <div>
               <h4 className="font-bold mb-3 flex items-center gap-2">
                 <ExternalLink className="h-5 w-5 text-accent" />
                 {t.officialLinks}
               </h4>
               <div className="flex flex-wrap gap-4">
-                <Button asChild variant="link" className="p-0 h-auto text-accent">
-                  <Link href={`https://${film.website}`} target="_blank" rel="noopener noreferrer">
-                    {t.website}
-                  </Link>
-                </Button>
+                {film.website && (
+                  <Button asChild variant="link" className="p-0 h-auto text-accent">
+                    <Link href={`https://${film.website}`} target="_blank" rel="noopener noreferrer">
+                      {t.website}
+                    </Link>
+                  </Button>
+                )}
                 {film.imdb && (
                   <Button asChild variant="link" className="p-0 h-auto text-accent">
                     <Link href={film.imdb} target="_blank" rel="noopener noreferrer">
@@ -226,6 +239,7 @@ export default function FilmCard({ film, index, lang }: { film: Film; index: num
                 )}
               </div>
             </div>
+            )}
           </div>
         )}
       </div>
