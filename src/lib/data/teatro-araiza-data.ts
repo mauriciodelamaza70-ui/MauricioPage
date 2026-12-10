@@ -13,6 +13,28 @@ const cinematicDirection = {
 export const teatroAraiza: Film[] = [
   {
     ...blank,
+    id: 'las-sirvientas-2026',
+    slug: 'las-sirvientas',
+    footerName: 'Las sirvientas',
+    title: 'Las sirvientas',
+    titleEn: 'The Maids',
+    year: '2026',
+    genre: 'Teatro en formato de cine',
+    genreEn: 'Theater in film format',
+    poster: '/images/las-sirvientas-poster.png',
+    // TODO(las-sirvientas): sustituir por el texto definitivo cuando llegue (y confirmar año y créditos).
+    synopsis: '[TEXTO PENDIENTE] La sinopsis de esta obra se publicará próximamente.',
+    synopsisEn: '[TEXT PENDING] The synopsis for this play will be published soon.',
+    credits: [
+      { roleEs: 'Dramaturgia', roleEn: 'Playwright', value: 'Jean Genet (Les Bonnes, 1947)' },
+      { roleEs: 'Dirección escénica', roleEn: 'Stage direction', value: 'Xavier Araiza' },
+      { roleEs: 'Reparto', roleEn: 'Cast', value: 'Angelina Ortegón, Daniel Borrego, Zaira Estrada' },
+      { roleEs: 'Presentada en', roleEn: 'Presented at', value: 'Teatro Laboratorio F' },
+      cinematicDirection,
+    ],
+  },
+  {
+    ...blank,
     id: 'la-diva-y-el-ganster-2026',
     slug: 'la-diva-y-el-ganster',
     footerName: 'La diva y el gánster',
