@@ -202,7 +202,17 @@ export type PressArticle = {
   titulo: string;
   tipo: string;
   categoria: PressCategory;
+  /** Categorías adicionales: la pieza también aparece al filtrar por ellas. */
+  categoriasSecundarias?: PressCategory[];
   anio: number | null;
+  /** Fecha completa de publicación en formato ISO (AAAA-MM-DD), cuando se conoce. */
+  fecha?: string;
+  /** Autor o entrevistador de la pieza. */
+  autor?: string;
+  /** Publicación destacada principal: se muestra primero y a todo lo ancho dentro de «Destacados». */
+  principal?: boolean;
+  /** Cita breve tomada textualmente de la publicación original, para la tarjeta principal. */
+  cita?: string;
   url: string;
   /** Marca las 3 piezas destacadas fijas que se muestran en la parte superior. */
   destacado?: boolean;
