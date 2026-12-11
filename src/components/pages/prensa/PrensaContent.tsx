@@ -8,6 +8,7 @@ import { pressArticles } from '@/lib/data';
 import type { PressArticle } from '@/lib/types';
 import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
+import FeaturedLeadCard from './FeaturedLeadCard';
 
 type Filter = 'todos' | 'cine' | 'conservacion';
 
@@ -22,12 +23,16 @@ const STEP = 8;
 
 function matchesFilter(article: PressArticle, filter: Filter): boolean {
   if (filter === 'todos') return true;
-  if (filter === 'cine') return article.categoria === 'Cine';
-  return article.categoria === 'Conservación' || article.categoria === 'Trayectoria';
+  const categorias = [article.categoria, ...(article.categoriasSecundarias ?? [])];
+  if (filter === 'cine') return categorias.includes('Cine');
+  return categorias.includes('Conservación') || categorias.includes('Trayectoria');
 }
 
 const byYearDesc = (a: PressArticle, b: PressArticle) =>
   (b.anio ?? -Infinity) - (a.anio ?? -Infinity);
+
+const byPrincipalThenYear = (a: PressArticle, b: PressArticle) =>
+  Number(b.principal ?? false) - Number(a.principal ?? false) || byYearDesc(a, b);
 
 export default function PrensaContent() {
   const [filter, setFilter] = useState<Filter>('todos');
@@ -35,7 +40,7 @@ export default function PrensaContent() {
   const [ccExpanded, setCcExpanded] = useState(false);
 
   const featured = useMemo(
-    () => pressArticles.filter((a) => a.destacado).sort(byYearDesc),
+    () => pressArticles.filter((a) => a.destacado).sort(byPrincipalThenYear),
     []
   );
 
@@ -75,6 +80,10 @@ export default function PrensaContent() {
         <h2 className="font-headline text-3xl md:text-4xl font-bold mb-8">Destacados</h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {featured.map((article) => {
+            if (article.principal) {
+              return <FeaturedLeadCard key={article.url} article={article} />;
+            }
+
             const inner = (
               <>
                 <div

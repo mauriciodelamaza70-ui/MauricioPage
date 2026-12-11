@@ -2,6 +2,22 @@ import type { PressArticle } from '../types';
 
 export const pressArticles: PressArticle[] = [
   {
+    fuente: 'FilmFreeway',
+    titulo: 'How the Wildlife Conservation Film Festival Keeps Biodiversity in Focus',
+    descripcion:
+      'Entrevista internacional con Mauricio De la Maza-Benignos sobre la misión del Wildlife Conservation Film Festival (WCFF), su trayectoria como cineasta y conservacionista, y la relación entre ciencia, biodiversidad y lenguaje cinematográfico. Una conversación sobre la identidad curatorial del festival, la integridad científica y el papel del cine para transformar nuestra percepción de la naturaleza.',
+    tipo: 'Entrevista internacional',
+    categoria: 'Conservación',
+    categoriasSecundarias: ['Cine'],
+    anio: 2026,
+    fecha: '2026-10-13',
+    autor: 'Rex Provost',
+    url: 'https://filmfreeway.com/articles/how-the-wildlife-conservation-film-festival/',
+    destacado: true,
+    principal: true,
+    cita: 'I’m not trying to make people care by telling them that they should care. I’m trying to make indifference a little harder.',
+  },
+  {
     fuente: 'Reforma',
     titulo: 'Busca provocar con su cine',
     descripcion:
@@ -407,7 +423,7 @@ export const pressArticles: PressArticle[] = [
     tipo: 'Crítica de cine dedicada',
     categoria: 'Cine',
     anio: 2022,
-    url: 'http://www.poderybelleza.com/opinion/la-loca-del-maniqui-a-traves-de-la-camara-de-cine/',
+    url: 'https://web.archive.org/web/20220928042256/http://www.poderybelleza.com/opinion/la-loca-del-maniqui-a-traves-de-la-camara-de-cine/',
   },
   {
     fuente: 'Milenio',
