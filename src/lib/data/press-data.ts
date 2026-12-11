@@ -423,7 +423,7 @@ export const pressArticles: PressArticle[] = [
     tipo: 'Crítica de cine dedicada',
     categoria: 'Cine',
     anio: 2022,
-    url: 'http://www.poderybelleza.com/opinion/la-loca-del-maniqui-a-traves-de-la-camara-de-cine/',
+    url: 'https://web.archive.org/web/20220928042256/http://www.poderybelleza.com/opinion/la-loca-del-maniqui-a-traves-de-la-camara-de-cine/',
   },
   {
     fuente: 'Milenio',
