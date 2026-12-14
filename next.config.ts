@@ -32,8 +32,19 @@ const nextConfig: NextConfig = {
         statusCode: 301 as const,
       })),
     );
+    // Ensayo publicado por error bajo /revista/; su dirección vieja está impresa en un
+    // PDF con DOI en Zenodo, por eso debe redirigir permanentemente a Confinium.
+    const confiniumRedirects = [
+      '/revista/la-conciencia-no-la-educacion',
+      '/revista/la-conciencia-no-la-educacion/',
+    ].map((source) => ({
+      source,
+      destination: 'https://confinium.mauriciodelamazabenignos.com/articulos/la-conciencia-no-la-educacion',
+      statusCode: 301 as const,
+    }));
     return [
       ...legacyRedirects,
+      ...confiniumRedirects,
       { source: '/:path+/', destination: '/:path+', permanent: true },
     ];
   },
