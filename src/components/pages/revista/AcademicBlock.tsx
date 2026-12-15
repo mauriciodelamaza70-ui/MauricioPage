@@ -34,9 +34,17 @@ const REPLY_EMAIL = 'mauriciodelamaza70@gmail.com';
  * ("Autor (año). Title EN / Título ES [Tipo]…"); si no se puede leer, usa `citationTitle`.
  */
 function essayTitle(data: AcademicFields, lang: Lang): string {
+  if (data.citationEn) {
+    const own = citationFor(data, lang)?.match(/\)\.\s(.+?)\.\s/);
+    return own?.[1] ?? data.citationTitle ?? '';
+  }
   const match = data.citation?.match(/\)\.\s(.+?)\s\/\s(.+?)\s[[(]/);
   if (match) return lang === 'en' ? match[1] : match[2];
   return data.citationTitle ?? '';
+}
+
+function citationFor(data: AcademicFields, lang: Lang): string | undefined {
+  return lang === 'en' && data.citationEn ? data.citationEn : data.citation;
 }
 
 /** Recuadro académico (resumen, palabras clave, DOI, cita, PDF, licencia). No se renderiza sin DOI. */
@@ -47,6 +55,7 @@ export function AcademicBlock({ data, lang }: { data?: AcademicFields; lang: Lan
   const abstract = lang === 'es' ? data.abstractEs : data.abstractEn;
   const keywords = lang === 'es' ? data.keywordsEs : data.keywordsEn;
   const doiUrl = data.zenodoUrl ?? `https://doi.org/${data.doi}`;
+  const citation = citationFor(data, lang);
 
   return (
     <aside
@@ -86,10 +95,10 @@ export function AcademicBlock({ data, lang }: { data?: AcademicFields; lang: Lan
         </a>
       </p>
 
-      {data.citation && (
+      {citation && (
         <div className="flex flex-col gap-1 text-sm">
           <span className="font-semibold text-foreground">{t.cite}:</span>
-          <p className="break-words leading-relaxed text-muted-foreground">{data.citation}</p>
+          <p className="break-words leading-relaxed text-muted-foreground">{citation}</p>
           {data.history && (
             <p className="mt-1 text-xs leading-relaxed text-muted-foreground">
               {data.history[lang]}

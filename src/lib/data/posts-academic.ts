@@ -210,6 +210,42 @@ export const postsAcademic: Record<string, AcademicFields> = {
     abstractEn:
       "A philosophical dialogue in the Platonic manner between two interlocutors, Arturo and Indalecio, set at a garden table with an untouched glass of water between them. It begins with a familiar complaint, that the young no longer develop judgment, and immediately subjects it to suspicion by recalling Socrates' objection to writing in Plato's Phaedrus. The dialogue then relocates the problem from the person to the environment: platforms that reward the immediate stance over sustained doubt, and the difficulty of calibrating when to act quickly and when to deliberate. It contrasts society, which deliberates through institutions and the friction that makes dissent possible, with the swarm, in which form emerges from local reactions to pheromone-like signals —the like and the algorithm— without anyone deciding it. It argues that the deliberative machinery has not disappeared but is being overlaid by faster swarm behavior, and concludes, through the image of water that kills by thirst or by drowning, that the task is not to choose once between efficiency and freedom but to know, each time, where one stands. A closing note acknowledges the text's deliberate contradiction: a written dialogue that warns against fixation by means of fixed form.",
   },
+  'narrativa-como-sustituto-de-la-razon': {
+    doi: '10.5281/zenodo.25216486',
+    zenodoUrl: 'https://doi.org/10.5281/zenodo.25216486',
+    pdfUrl:
+      'https://zenodo.org/records/25216486/files/Narrative_as_a_Substitute_for_Reason_La_narrativa_como_sustituto_de_la_razon.pdf?download=1',
+    license: {
+      name: 'CC BY-NC-ND 4.0',
+      url: 'https://creativecommons.org/licenses/by-nc-nd/4.0/',
+    },
+    citationTitle:
+      'La narrativa como sustituto de la razón: Notas sobre reconocimiento, atribución y el mecanismo que las corrompe',
+    citation:
+      'De la Maza-Benignos, M. (2026). La narrativa como sustituto de la razón: Notas sobre reconocimiento, atribución y el mecanismo que las corrompe. Confinium, 1, e6. https://doi.org/10.5281/zenodo.25216486',
+    citationEn:
+      'De la Maza-Benignos, M. (2026). Narrative as a substitute for reason: Notes on recognition, attribution, and the mechanism that corrupts them. Confinium, 1, e6. https://doi.org/10.5281/zenodo.25216486',
+    keywordsEs: [
+      'epistemología social',
+      'autoría',
+      'reconocimiento',
+      'narrativa',
+      'evidencia',
+      'justicia rectificatoria',
+      'libertad de conciencia',
+      'teoría de juegos',
+    ],
+    keywordsEn: [
+      'social epistemology',
+      'authorship',
+      'recognition',
+      'narrative',
+      'evidence',
+      'rectificatory justice',
+      'freedom of conscience',
+      'game theory',
+    ],
+  },
   'plataformas-digitales': {
     doi: '10.5281/zenodo.24234672',
     zenodoUrl: 'https://doi.org/10.5281/zenodo.24234672',

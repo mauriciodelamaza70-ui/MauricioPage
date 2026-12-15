@@ -32,8 +32,9 @@ import {
 } from '@/lib/revista-seo';
 
 /** Ensayos bilingües que también traducen la portada (H1 y byline), así que la renderizan ellos mismos. */
-const SELF_HERO_ESSAYS: Record<string, ComponentType> = {
+const SELF_HERO_ESSAYS: Record<string, ComponentType<{ academic?: AcademicFields }>> = {
   'la-diva-y-el-ganster': DivaGansterEssay,
+  'narrativa-como-sustituto-de-la-razon': NarrativaRazonEssay,
 };
 
 /** En ensayos HTML, marca dónde va el bloque académico: el primero en español, el segundo en inglés. */
@@ -43,7 +44,6 @@ const ACADEMIC_MARKER = '<!--academic-->';
 const BILINGUAL_ESSAYS: Record<string, ComponentType<{ academic?: AcademicFields }>> = {
   'barreras-de-entrada': BarrerasEssay,
   'el-mundo-de-los-entes-eco': EntesEcoEssay,
-  'narrativa-como-sustituto-de-la-razon': NarrativaRazonEssay,
   'el-riesgo-de-no-arriesgar': RiesgoArriesgarEssay,
   'la-ia-y-la-trampa-del-perro': IaTrampaPerroEssay,
   'teleologia-conciencia-y-sentido': TeleologiaEssay,
@@ -246,7 +246,7 @@ export default async function PostPage({ params }: PageProps) {
       <>
         {jsonLdScript}
         <article className="pb-24">
-          <SelfHeroEssay />
+          <SelfHeroEssay academic={post.doi ? post : undefined} />
           <div className="container mx-auto px-4">{shareBlock}</div>
         </article>
       </>
