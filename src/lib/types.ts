@@ -74,6 +74,8 @@ export type Post = {
   license?: { name: string; url: string };
   /** Referencia en formato "Cómo citar". */
   citation?: string;
+  /** Referencia "Cite as" en inglés; si se define, `citation` se muestra solo en español. */
+  citationEn?: string;
   /** Línea opcional de historial editorial, mostrada bajo la cita. */
   history?: { es: string; en: string };
   /** Título completo para `citation_title`; si no se define, se usa `title`. */
@@ -97,6 +99,7 @@ export type AcademicFields = Pick<
   | 'keywordsEn'
   | 'license'
   | 'citation'
+  | 'citationEn'
   | 'history'
   | 'citationTitle'
 >;
