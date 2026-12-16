@@ -22,9 +22,26 @@ export const teatroAraiza: Film[] = [
     genre: 'Teatro en formato de cine',
     genreEn: 'Theater in film format',
     poster: '/images/las-sirvientas-poster.png',
-    // TODO(las-sirvientas): sustituir por el texto definitivo cuando llegue (y confirmar año y créditos).
-    synopsis: '[TEXTO PENDIENTE] La sinopsis de esta obra se publicará próximamente.',
-    synopsisEn: '[TEXT PENDING] The synopsis for this play will be published soon.',
+    // TODO(las-sirvientas): confirmar año y créditos.
+    synopsis: `En 1933, en Le Mans, Francia, las hermanas Christine y Léa Papin, empleadas domésticas, asesinaron a la señora de la casa y a su hija. El crimen, cometido con sadismo, tuvo resonancia periodística y colectiva como síntoma de una sociedad cuyas clases patronales someten a las empleadas del hogar, y a trabajadores de otros sectores, a formas de explotación, humillación y racismo.
+
+El escandaloso acontecimiento puso en el debate público la violencia y las pulsiones inconscientes de las hermanas Papin.
+
+Criminalistas, abogados, psicólogos, psiquiatras, sociólogos, filósofos y escritores estudiaron el caso, entre ellos el psicoanalista Jacques Lacan y la filósofa existencialista Simone de Beauvoir. Jean-Paul Sartre, por su parte, escribió un extenso ensayo sobre la obra de Genet, *San Genet, comediante y mártir*, donde analiza el sentido de *Las sirvientas*.
+
+Poeta del teatro, Genet reconstruye artísticamente el asesinato de Le Mans. Acentúa el imaginario perverso de las sirvientas y la posibilidad, siempre latente, de la rebelión y del distanciamiento de la fascinación por el poder patronal: la desobediencia, los juegos secretos de representación y la rebeldía, incluso en la situación límite entre la inercia cotidiana, el asesinato y la muerte propia como urgente salida existencial.
+
+El dramaturgo explora teatralmente el juego de espejos en las identidades ideológicas, los traumas y las patologías; la dialéctica del amo y el esclavo; la fascinación y el odio entre la patrona y sus empleadas domésticas; el conflicto permanente, sutil y descarnado, entre quien paga y quien trabaja, en una sociedad dominada por la economía, la cultura, el clasismo, el racismo y la falsa moral del sistema capitalista.`,
+    synopsisEn: `In 1933, in Le Mans, France, the sisters Christine and Léa Papin, domestic workers, murdered the lady of the house and her daughter. The crime, committed with sadism, resonated in the press and across society as a symptom of a world whose employing classes subject domestic workers, and workers in other sectors, to exploitation, humiliation and racism.
+
+The scandal brought the violence and unconscious drives of the Papin sisters into public debate.
+
+Criminologists, lawyers, psychologists, psychiatrists, sociologists, philosophers and writers studied the case, among them the psychoanalyst Jacques Lacan and the existentialist philosopher Simone de Beauvoir. Jean-Paul Sartre, for his part, wrote an extensive essay on Genet's work, *Saint Genet: Actor and Martyr*, in which he analyzes the meaning of *The Maids*.
+
+A poet of the theater, Genet artistically reconstructs the Le Mans murder. He heightens the perverse imaginary of the maids and the ever-latent possibility of rebellion and of breaking free from the fascination with their employers' power: disobedience, secret games of role-play and revolt, even in the limit situation between everyday inertia, murder and one's own death as an urgent existential way out.
+
+The playwright theatrically explores the play of mirrors in ideological identities, traumas and pathologies; the master–slave dialectic; the fascination and hatred between the mistress and her maids; the permanent conflict, subtle and raw, between those who pay and those who work, in a society dominated by the economy, culture, classism, racism and the false morality of the capitalist system.`,
+    synopsisSignature: 'Xavier Araiza',
     credits: [
       { roleEs: 'Dramaturgia', roleEn: 'Playwright', value: 'Jean Genet (Les Bonnes, 1947)' },
       { roleEs: 'Dirección escénica', roleEn: 'Stage direction', value: 'Xavier Araiza' },
@@ -42,10 +59,20 @@ export const teatroAraiza: Film[] = [
     year: '2026',
     genre: 'Teatro en formato de cine',
     genreEn: 'Theater in film format',
-    synopsis:
-      'Dos personajes extremos, contradictorios, actúan en la frontera peligrosa de la mafia y el mundo del teatro y del cine, atrapados en el tráfico y consumo de drogas y el fetichismo enloquecedor del dinero y las armas. En el sadomasoquismo de la trama teatral se manifiestan la violencia física, el inconsciente, los símbolos del poder criminal de un capo de la mafia y la inteligencia y emociones turbulentas de una actriz que ha soñado ser diva glamorosa y famosa del escenario teatral y la pantalla cinematográfica. El enfrentamiento está vinculado fatalmente con el tráfico y consumo de cocaína, la política y el lavado de dinero. *LA DIVA Y EL GÁNSTER* es una radiografía teatral de la patología social contemporánea, encarnada en el escenario por dos personajes en el límite de la existencia: instinto de muerte y pulsión erótica materializados en la ficción escénica y la realidad cotidiana, en el pasado y presente del conflicto individual y social. Escritura dramatúrgica y puesta en escena del clandestinaje, la venganza y la justicia: tragedia contemporánea que sucede ante un público que vive en el inquietante laberinto local, nacional e internacional, registrado constantemente para mostrarlo con la tecnología de internet y la información mediática crítica, o mediante la manipulación propagandística (*fake news*) y la inteligencia artificial.',
-    synopsisEn:
-      "Two extreme, contradictory characters act on the dangerous frontier between the mafia and the world of theater and film, trapped in drug trafficking and consumption and in the maddening fetishism of money and guns. In the sadomasochism of the theatrical plot, physical violence, the unconscious and the symbols of a mafia boss's criminal power come to light, along with the intelligence and turbulent emotions of an actress who has dreamed of becoming a glamorous, famous diva of the stage and the screen. The confrontation is fatally bound up with cocaine trafficking and consumption, politics and money laundering. *LA DIVA Y EL GÁNSTER* is a theatrical X-ray of contemporary social pathology, embodied on stage by two characters at the edge of existence: the death instinct and the erotic drive made material in stage fiction and everyday reality, in the past and present of individual and social conflict. A dramaturgy and staging of clandestinity, revenge and justice: a contemporary tragedy unfolding before an audience that lives in an unsettling local, national and international labyrinth, constantly recorded and displayed through internet technology and critical media, or through propaganda (*fake news*) and artificial intelligence.",
+    synopsis: `*LA DIVA Y EL GÁNSTER* es una radiografía teatral de la patología social contemporánea, encarnada en escena por dos personajes en el límite de la existencia: instinto de muerte y pulsión erótica materializados en la ficción escénica y en la realidad cotidiana, en el pasado y el presente de un conflicto individual que desemboca en la ceremonia final del asesinato y el suicidio, como salida radical a la decadencia del poder económico y del glamour del espectáculo.
+
+En el sadomasoquismo de la trama se manifiestan la violencia física, el inconsciente y los símbolos del poder criminal de un capo de la mafia, frente a la inteligencia y las emociones turbulentas de una actriz que ha soñado con ser una diva glamorosa y famosa del teatro y del cine.
+
+Extremos y contradictorios, los personajes actúan en la peligrosa frontera entre la destrucción mafiosa y el mundo creativo del teatro y del cine, y mueren atrapados en el tráfico y el consumo de drogas y en el fetichismo enloquecedor del dinero y de las armas.
+
+Escritura dramatúrgica y puesta en escena del clandestinaje, la venganza y la justicia: una tragedia contemporánea ante un público que vive en el inquietante laberinto local, nacional e internacional, registrado y exhibido constantemente por internet y la información mediática crítica, o mediante la manipulación propagandística (*fake news*) y la inteligencia artificial.`,
+    synopsisEn: `*LA DIVA Y EL GÁNSTER* is a theatrical X-ray of contemporary social pathology, embodied on stage by two characters at the edge of existence: the death instinct and the erotic drive made material in stage fiction and in everyday reality, in the past and present of an individual conflict that culminates in the final ceremony of murder and suicide, as a radical way out of the decay of economic power and the glamour of show business.
+
+In the sadomasochism of the plot, physical violence, the unconscious and the symbols of a mafia boss's criminal power come to light, set against the intelligence and turbulent emotions of an actress who has dreamed of becoming a glamorous, famous diva of the stage and the screen.
+
+Extreme and contradictory, the characters act on the dangerous frontier between mafia destruction and the creative world of theater and film, and die trapped in drug trafficking and consumption and in the maddening fetishism of money and guns.
+
+A dramaturgy and staging of clandestinity, revenge and justice: a contemporary tragedy before an audience living in an unsettling local, nacional and international labyrinth, constantly recorded and displayed through the internet and critical media, or through propaganda (*fake news*) and artificial intelligence.`,
     synopsisSignature: 'Xavier Araiza',
     credits: [
       { roleEs: 'Dramaturgia y dirección escénica', roleEn: 'Playwright and stage direction', value: 'Xavier Araiza' },
@@ -71,10 +98,33 @@ export const teatroAraiza: Film[] = [
     year: '2023',
     genre: 'Teatro en formato de cine',
     genreEn: 'Theater in film format',
-    synopsis:
-      'Adaptación cinematográfica de la puesta en escena de Xavier Araiza. Un sacerdote y un moribundo conversan; poco a poco, el moribundo relata su falta de arrepentimiento por lo que hizo mientras disfrutaba de la vida, y pone en cuestión la idea de Dios y su intervención en el mundo.',
-    synopsisEn:
-      "A film adaptation of Xavier Araiza's stage production. A priest and a dying man converse; little by little, the dying man recounts his lack of repentance for what he did while enjoying life, calling into question the idea of God and his intervention in the world.",
+    synopsis: `Recluido en prisión, el Marqués de Sade escribió en 1782 *Diálogo entre un sacerdote y un moribundo*, un texto breve, de alta intensidad intelectual y emocional, entre la filosofía y la teología.
+
+Escritor perseguido, censurado, demonizado y negado durante dos siglos, puso en su obra literaria frente al espejo el lado oscuro y siniestro de las acciones individuales y sociales.
+
+Aristócrata y revolucionario, habitante del París turbulento del siglo XVIII, el Siglo de las Luces y de la Revolución francesa, desde finales del siglo XX es reconocido universalmente.
+
+Desde su soledad en prisión, la imaginación de Sade exploró los límites, la frontera entre la fe y la razón, la moral inquisitorial y el placer, la ciencia y la ética, la política y la guerra, el más acá de la vida y el más allá de la muerte.
+
+Su indagación de los mecanismos individuales y sociales aborda la delicada y movediza frontera entre el Bien y el Mal, que da sentido al horror y a la crueldad que hoy, más que nunca, se manifiestan a la luz del día como espectáculo: el narcotráfico, el fanatismo terrorista, la hambruna, la política, la guerra y el extremo del genocidio neofascista.
+
+Otras de sus obras son *La filosofía en el tocador*, *Las ciento veinte jornadas de Sodoma*, *Juliette* y *Justine*. Su literatura ha sido estudiada por biógrafos, poetas, filósofos, psicoanalistas y lingüistas.
+
+Sade es el hombre que, con su apellido, dio origen a la palabra sadismo y a su significado perturbador y siniestro.`,
+    synopsisEn: `While imprisoned, the Marquis de Sade wrote *Dialogue between a Priest and a Dying Man* in 1782, a brief text of great intellectual and emotional intensity, between philosophy and theology.
+
+A persecuted, censored, demonized writer, denied for two centuries, in his literary work he held up a mirror to the dark, sinister side of individual and social actions.
+
+An aristocrat and a revolutionary, an inhabitant of the turbulent Paris of the eighteenth century, the Age of Enlightenment and of the French Revolution, he has been universally recognized since the late twentieth century.
+
+From the solitude of his prison, Sade's imagination explored the limits: the frontier between faith and reason, inquisitorial morality and pleasure, science and ethics, politics and war, the here and now of life and the beyond of death.
+
+His inquiry into individual and social mechanisms addresses the delicate, shifting frontier between Good and Evil, which gives meaning to the horror and cruelty that today, more than ever, appear in broad daylight as spectacle: drug trafficking, terrorist fanaticism, famine, politics, war and the extreme of neo-fascist genocide.
+
+His other works include *Philosophy in the Boudoir*, *The 120 Days of Sodom*, *Juliette* and *Justine*. His literature has been studied by biographers, poets, philosophers, psychoanalysts and linguists.
+
+Sade is the man whose name gave rise to the word sadism, with its disturbing and sinister meaning.`,
+    synopsisSignature: 'Xavier Araiza',
     credits: [
       { roleEs: 'Texto', roleEn: 'Text', value: 'Donatien Alphonse François, marqués de Sade (1782)' },
       { roleEs: 'Dirección escénica', roleEn: 'Stage direction', value: 'Xavier Araiza' },

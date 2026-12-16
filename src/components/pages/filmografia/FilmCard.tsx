@@ -111,7 +111,11 @@ export default function FilmCard({ film, index, lang }: { film: Film; index: num
         {synopsis && (
           <div className="space-y-4">
             <h4 className="font-bold text-xl border-l-4 border-accent pl-4">{t.synopsis}</h4>
-            <p className="text-lg text-muted-foreground leading-relaxed">{renderEmphasis(synopsis)}</p>
+            {synopsis.split(/\n{2,}/).map((paragraph, i) => (
+              <p key={i} className="text-lg text-muted-foreground leading-relaxed">
+                {renderEmphasis(paragraph)}
+              </p>
+            ))}
             {film.synopsisSignature && (
               <p className="text-right text-muted-foreground italic">{`— ${film.synopsisSignature}`}</p>
             )}
