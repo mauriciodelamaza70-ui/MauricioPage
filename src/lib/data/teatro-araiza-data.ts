@@ -147,10 +147,21 @@ Sade is the man whose name gave rise to the word sadism, with its disturbing and
     year: '2023',
     genre: 'Teatro en formato de cine',
     genreEn: 'Theater in film format',
-    synopsis:
-      '“El infierno son los otros.” Una fusión entre la puesta en escena de Xavier Araiza y el juego cinematográfico de Mauricio de la Maza-Benignos sobre el clásico de Sartre: un cuestionamiento sobre la existencia humana que sigue vigente.',
-    synopsisEn:
-      "“Hell is other people.” A fusion of Xavier Araiza's stage production and Mauricio de la Maza-Benignos's cinematic play on Sartre's classic: a questioning of human existence that remains as relevant as ever.",
+    synopsis: `*A puerta cerrada* es la pieza más representada en los escenarios internacionales del dramaturgo, novelista y filósofo francés Jean-Paul Sartre.
+
+En ella, Sartre trata el tema de la libertad y la relación compleja y conflictiva entre los individuos y los colectivos sociales, desde la visión del mundo y la moral existencialista que profundizó filosóficamente en sus libros *El ser y la nada* y *Crítica de la razón dialéctica*; en la ficción de sus novelas *La náusea* y la trilogía *Los caminos de la libertad*, que abre con *La edad de la razón*; y en piezas teatrales como *Las manos sucias*, *El diablo y Dios* y *La puta respetuosa*, entre otras obras.
+
+Con la metáfora del infierno y del castigo eterno, ajenos a la teología cristiana, la trama de *A puerta cerrada* toca fibras emocionales intensas e ideas perturbadoras sobre la existencia, en el trazo humano entre la vida y la muerte, en esta época en que experimentamos a flor de piel el fenómeno universal de la explotación que genera la pobreza y la riqueza extremas, la violencia y la guerra, el genocidio, el narcotráfico, las enfermedades que surgen con el estrés y la depresión, y las pandemias provocadas por la contaminación y el calentamiento del planeta.
+
+La puesta en escena nos enfrenta con el desasosiego y el miedo, la angustia y el absurdo, instalados en la delgada línea que separa la vida de la nada. Plantea que la libertad está condicionada por la relación intersubjetiva, siempre abierta a la conciencia crítica y a la voluntad de romper las cadenas que atan al individuo en su relación con los otros.`,
+    synopsisEn: `*No Exit* (*Huis clos*) is the most widely performed play on international stages by the French playwright, novelist and philosopher Jean-Paul Sartre.
+
+In it, Sartre addresses freedom and the complex, conflictive relationship between individuals and social collectives, from the existentialist worldview and morality he explored philosophically in *Being and Nothingness* and *Critique of Dialectical Reason*; in the fiction of his novels *Nausea* and the trilogy *The Roads to Freedom*, which opens with *The Age of Reason*; and in plays such as *Dirty Hands*, *The Devil and the Good Lord* and *The Respectful Prostitute*, among other works.
+
+Through the metaphor of hell and eternal punishment, detached from Christian theology, the plot of *No Exit* touches intense emotional chords and disturbing ideas about existence, along the human line between life and death, in an age when we feel on our own skin the universal phenomenon of exploitation that breeds extreme poverty and wealth, violence and war, genocide, drug trafficking, illnesses born of stress and depression, and pandemics caused by pollution and global warming.
+
+The staging confronts us with unease and fear, anguish and the absurd, set on the thin line that separates life from nothingness. It proposes that freedom is conditioned by intersubjective relationships, always open to critical consciousness and to the will to break the chains that bind the individual in relation to others.`,
+    synopsisSignature: 'Xavier Araiza',
     credits: [
       { roleEs: 'Dramaturgia', roleEn: 'Playwright', value: 'Jean-Paul Sartre (Huis clos, 1944)' },
       { roleEs: 'Dirección escénica', roleEn: 'Stage direction', value: 'Xavier Araiza' },
@@ -167,10 +178,29 @@ Sade is the man whose name gave rise to the word sadism, with its disturbing and
     year: '2022',
     genre: 'Película experimental',
     genreEn: 'Experimental film',
-    synopsis:
-      'A partir de segmentos filmados en vivo y del montaje ideológico, esta película experimental, derivada de la obra regiomontana de Xavier Araiza, reconstruye la psique de una mujer fragmentada y toca la violencia real y simbólica contra las mujeres.',
-    synopsisEn:
-      "Built from live-filmed segments and ideological montage, this experimental film, derived from Xavier Araiza's play from Monterrey, reconstructs the psyche of a fragmented woman and confronts real and symbolic violence against women.",
+    synopsis: `*La loca del maniquí* es una mujer inteligente, culta y brillante, marcada desde niña, en su adolescencia y en su vida adulta, por la represión familiar, el acoso y la violencia.
+
+A lo largo de su existencia, el personaje, en extrema fragilidad existencial y en su relación con los otros, moralistas y represores, es orillado a refugiarse en la locura, única forma de escape, donde confunde su identidad dañada y desdoblada con la personificación delirante de su maniquí mutilado, reflejo de ella misma en el irremediable proceso hacia la psicosis.
+
+En su teatro secreto, el maniquí, su alter ego, es el espejo silencioso de su dolor y de su resistencia.
+
+Monólogo crudo y crítico que nos sumerge en la vida angustiosa de las mujeres que, en su lucha por sobrevivir, al final se quiebran en la depresión y en situaciones extremas: la psicosis, la locura.
+
+En su incoherente montaje escénico, representación de su extravío de lo real, ella escenifica la tragedia de su vida y, en el fenómeno de la ficción teatral, muestra la violencia hacia las mujeres y el machismo que predomina en la familia y en los colectivos sociales conservadores, hoy rechazados por las ideas críticas y los movimientos feministas y de la diversidad sexual, en México y en el mundo.
+
+*La loca del maniquí* es dramaturgia y puesta en escena que nos confronta con la milenaria cultura patriarcal y la violencia represora que ejerce sobre la psique y los cuerpos.`,
+    synopsisEn: `*La loca del maniquí* is an intelligent, cultured, brilliant woman, marked since childhood, through adolescence and into adult life, by family repression, harassment and violence.
+
+Throughout her existence, the character, in extreme existential fragility and in her relationships with others, moralizers and repressors, is driven to take refuge in madness, her only escape, where she confuses her damaged, split identity with the delirious personification of her mutilated mannequin, a reflection of herself in the irreversible slide toward psychosis.
+
+In her secret theater, the mannequin, her alter ego, is the silent mirror of her pain and her resistance.
+
+A raw and critical monologue that immerses us in the anguished lives of women who, in their struggle to survive, finally break down into depression and extreme situations: psychosis, madness.
+
+In her incoherent staging, a representation of her loss of reality, she enacts the tragedy of her life and, through the phenomenon of theatrical fiction, reveals violence against women and the machismo that prevails in the family and in conservative social groups, now rejected by critical thought and by feminist and sexual diversity movements, in Mexico and around the world.
+
+*La loca del maniquí* is a dramaturgy and staging that confronts us with millennia of patriarchal culture and the repressive violence it inflicts on minds and bodies.`,
+    synopsisSignature: 'Xavier Araiza',
     credits: [
       { roleEs: 'Basada en', roleEn: 'Based on', value: 'la obra homónima de Xavier Araiza' },
       cinematicDirection,
