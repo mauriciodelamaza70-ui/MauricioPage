@@ -108,10 +108,10 @@ Desde su soledad en prisión, la imaginación de Sade exploró los límites, la 
 
 Su indagación de los mecanismos individuales y sociales aborda la delicada y movediza frontera entre el Bien y el Mal, que da sentido al horror y a la crueldad que hoy, más que nunca, se manifiestan a la luz del día como espectáculo: el narcotráfico, el fanatismo terrorista, la hambruna, la política, la guerra y el extremo del genocidio neofascista.
 
-Otras de sus obras son La filosofía en el tocador, Las ciento veinte jornadas de Sodoma, Juliette y Justine. Su literatura ha sido estudiada por biógrafos, poetas, filósofos, psicoanalistas y lingüistas.
+Otras de sus obras son *La filosofía en el tocador*, *Las ciento veinte jornadas de Sodoma*, *Juliette* y *Justine*. Su literatura ha sido estudiada por biógrafos, poetas, filósofos, psicoanalistas y lingüistas.
 
 Sade es el hombre que, con su apellido, dio origen a la palabra sadismo y a su significado perturbador y siniestro.`,
-    synopsisEn: `While imprisoned, the Marquis de Sade wrote Dialogue between a Priest and a Dying Man in 1782, a brief text of great intellectual and emotional intensity, between philosophy and theology.
+    synopsisEn: `While imprisoned, the Marquis de Sade wrote *Dialogue between a Priest and a Dying Man* in 1782, a brief text of great intellectual and emotional intensity, between philosophy and theology.
 
 A persecuted, censored, demonized writer, denied for two centuries, in his literary work he held up a mirror to the dark, sinister side of individual and social actions.
 
@@ -121,7 +121,7 @@ From the solitude of his prison, Sade's imagination explored the limits: the fro
 
 His inquiry into individual and social mechanisms addresses the delicate, shifting frontier between Good and Evil, which gives meaning to the horror and cruelty that today, more than ever, appear in broad daylight as spectacle: drug trafficking, terrorist fanaticism, famine, politics, war and the extreme of neo-fascist genocide.
 
-His other works include Philosophy in the Boudoir, The 120 Days of Sodom, Juliette and Justine. His literature has been studied by biographers, poets, philosophers, psychoanalysts and linguists.
+His other works include *Philosophy in the Boudoir*, *The 120 Days of Sodom*, *Juliette* and *Justine*. His literature has been studied by biographers, poets, philosophers, psychoanalysts and linguists.
 
 Sade is the man whose name gave rise to the word sadism, with its disturbing and sinister meaning.`,
     synopsisSignature: 'Xavier Araiza',
