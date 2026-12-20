@@ -94,6 +94,18 @@ const nextConfig: NextConfig = {
         port: '',
         pathname: '/**',
       },
+      {
+        protocol: 'https',
+        hostname: 'confinium.mauriciodelamazabenignos.com',
+        port: '',
+        pathname: '/**',
+      },
+      {
+        protocol: 'https',
+        hostname: 'www.mauriciodelamazabenignos.com',
+        port: '',
+        pathname: '/**',
+      },
     ],
   },
 };

@@ -7,7 +7,7 @@ import { Card, CardHeader, CardTitle, CardContent } from "@/components/ui/card";
 import { ArrowRight, Camera, FileText, Aperture, Quote, Music, Film } from "lucide-react";
 import { services } from "@/lib/data/services-data";
 import { biography } from "@/lib/data/about-data";
-import { postsMeta } from "@/lib/data/posts-meta";
+import type { ConfiniumCard } from "@/lib/confinium-recientes";
 import HeroSlider from "@/components/pages/home/HeroSlider";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { TheatreIcon } from "@/components/icons";
@@ -16,7 +16,7 @@ import ProductionsCarousel from "@/components/pages/home/ProductionsCarousel";
 import MusicCarousel from "@/components/pages/home/MusicCarousel";
 import PerformingArtsSection from "@/components/pages/home/PerformingArtsSection";
 
-export default function HomeContent() {
+export default function HomeContent({ confiniumPosts }: { confiniumPosts: ConfiniumCard[] }) {
   const bioImage = PlaceHolderImages.find(p => p.id === 'biography-mauricio');
   const ctaImage = PlaceHolderImages.find(p => p.id === 'cta-bg');
 
@@ -217,19 +217,19 @@ export default function HomeContent() {
               <p className="text-sm uppercase tracking-widest text-accent mt-3">Ensayos en la frontera</p>
             </div>
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
-              {postsMeta.slice(0, 3).map((post) => {
-                const postImage = PlaceHolderImages.find(p => p.id === post.imageId);
+              {confiniumPosts.map((post) => {
+                const postImage = post.image;
                 return (
                   <Card key={post.id} className="overflow-hidden group">
                     {postImage && (
                        <div className={`aspect-video overflow-hidden ${post.imageFit === 'contain' ? 'bg-secondary' : ''}`}>
                         <Image
-                          src={postImage.imageUrl}
+                          src={postImage.url}
                           alt={post.title}
                           width={600}
                           height={400}
                           className={`w-full h-full ${post.imageFit === 'contain' ? 'object-contain' : 'object-cover'} group-hover:scale-105 transition-transform duration-300`}
-                           data-ai-hint={postImage.imageHint}
+                           data-ai-hint={postImage.hint}
                         />
                       </div>
                     )}
@@ -240,7 +240,7 @@ export default function HomeContent() {
                     <CardContent>
                       <p className="text-muted-foreground">{post.excerpt}</p>
                       <Button asChild variant="link" className="text-accent p-0 h-auto mt-4">
-                        <Link href={`/revista/${post.slug}`}>Leer más <ArrowRight className="ml-2 h-5 w-5" /></Link>
+                        <Link href={post.href}>Leer más <ArrowRight className="ml-2 h-5 w-5" /></Link>
                       </Button>
                     </CardContent>
                   </Card>
@@ -249,7 +249,7 @@ export default function HomeContent() {
             </div>
              <div className="text-center mt-12">
               <Button asChild size="lg" className="bg-accent hover:bg-accent/90">
-                <Link href="/revista">Ver todas las publicaciones</Link>
+                <Link href="https://confinium.mauriciodelamazabenignos.com/indice">Ver todas las publicaciones</Link>
               </Button>
             </div>
           </div>
