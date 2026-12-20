@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import HomeContent from '@/components/pages/home/HomeContent';
+import { getConfiniumRecientes } from '@/lib/confinium-recientes';
 
 const ogImage = {
   url: '/images/revista/ia-trampa-perro/1-nous.png',
@@ -18,6 +19,7 @@ export const metadata: Metadata = {
   },
 };
 
-export default function Home() {
-  return <HomeContent />;
+export default async function Home() {
+  const confiniumPosts = await getConfiniumRecientes();
+  return <HomeContent confiniumPosts={confiniumPosts} />;
 }
