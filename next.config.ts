@@ -42,9 +42,17 @@ const nextConfig: NextConfig = {
       destination: 'https://confinium.mauriciodelamazabenignos.com/articulos/la-conciencia-no-la-educacion',
       statusCode: 301 as const,
     }));
+    // Solo la ruta exacta /revista (y su variante con barra final); los artículos
+    // y /revista/colaboradores no se redirigen.
+    const revistaIndexRedirects = ['/revista', '/revista/'].map((source) => ({
+      source,
+      destination: 'https://confinium.mauriciodelamazabenignos.com/indice',
+      statusCode: 301 as const,
+    }));
     return [
       ...legacyRedirects,
       ...confiniumRedirects,
+      ...revistaIndexRedirects,
       { source: '/:path+/', destination: '/:path+', permanent: true },
     ];
   },
