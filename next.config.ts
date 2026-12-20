@@ -17,8 +17,8 @@ const nextConfig: NextConfig = {
       ['/nosotros/', '/nosotros'],
       ['/colaboradores', '/revista/colaboradores'],
       ['/category/colaboradores', '/revista/colaboradores'],
-      ['/category/noticias', '/revista'],
-      ['/cultura', '/revista'],
+      ['/category/noticias', '/prensa'],
+      ['/cultura', '/'],
       ['/video/en-busca-del-aguila-elegante', '/cortos-documentales'],
       ['/video/historias-del-septentrion-la-batalla-del-carrizal-y-el-cachorrito-carbonero', '/cortos-documentales'],
       ['/2021/09/10/ad-memoriam-rei-perpetuam-pastizales-mexicanos-en-via-de-extincion', '/filmografia#ad-memoriam-rei-perpetuam'],
@@ -42,9 +42,17 @@ const nextConfig: NextConfig = {
       destination: 'https://confinium.mauriciodelamazabenignos.com/articulos/la-conciencia-no-la-educacion',
       statusCode: 301 as const,
     }));
+    // Solo la ruta exacta /revista (y su variante con barra final); los artículos
+    // y /revista/colaboradores no se redirigen.
+    const revistaIndexRedirects = ['/revista', '/revista/'].map((source) => ({
+      source,
+      destination: 'https://confinium.mauriciodelamazabenignos.com/indice',
+      statusCode: 301 as const,
+    }));
     return [
       ...legacyRedirects,
       ...confiniumRedirects,
+      ...revistaIndexRedirects,
       { source: '/:path+/', destination: '/:path+', permanent: true },
     ];
   },
