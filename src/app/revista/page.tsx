@@ -18,7 +18,7 @@ import {
 export const metadata: Metadata = {
   title: { absolute: REVISTA_TITLE },
   description: REVISTA_DESCRIPTION,
-  alternates: { canonical: '/revista' },
+  alternates: { canonical: 'https://confinium.mauriciodelamazabenignos.com/' },
   openGraph: {
     type: 'website',
     locale: 'es_MX',
